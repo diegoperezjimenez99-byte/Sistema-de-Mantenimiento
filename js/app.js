@@ -11,7 +11,7 @@ const selectConsultaPrioridad = document.getElementById("consulta-prioridad");
 const inputConsultaId = document.getElementById("consulta-id");
 const btnBuscar = document.querySelector(".buscar");
 const tablaSolicitudes = document.getElementById("tabla-solicitudes");
-        
+
 const divResumen = document.getElementById("resumen");
 const divInforme = document.getElementById("informe");
 const divInforme2 = document.getElementById("informe2");
@@ -109,7 +109,7 @@ formulario.addEventListener("submit", function (event) {
     return;
   }
 
-  if (horas <= 0 || !Number.isInteger(horas)) {
+  if (horas <= 0) {
     alert("Las horas estimadas deben ser un número entero mayor a 0.");
     return;
   }
